@@ -1,0 +1,1 @@
+void set_light (unsigned int red);
