@@ -1,7 +1,6 @@
 #ifndef __STM32L476R_NUCLEO_CLOCK_H
 #define __STM32L476R_NUCLEO_CLOCK_H
 #include "stm32l476xx.h"
-#include "clock.h"
 
 void setUpClock(unsigned char);
 

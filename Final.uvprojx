@@ -133,11 +133,11 @@
             <RunIndependent>0</RunIndependent>
             <UpdateFlashBeforeDebugging>1</UpdateFlashBeforeDebugging>
             <Capability>1</Capability>
-            <DriverSelection>4096</DriverSelection>
+            <DriverSelection>-1</DriverSelection>
           </Flash1>
           <bUseTDR>1</bUseTDR>
           <Flash2>BIN\UL2CM3.DLL</Flash2>
-          <Flash3>"" ()</Flash3>
+          <Flash3></Flash3>
           <Flash4></Flash4>
           <pFcarmOut></pFcarmOut>
           <pFcarmGrp></pFcarmGrp>
@@ -384,14 +384,14 @@
           <GroupName>Source Group 1</GroupName>
           <Files>
             <File>
-              <FileName>system_stm32l4xx.h</FileName>
+              <FileName>startup_stm32l476xx.s</FileName>
               <FileType>2</FileType>
-              <FilePath>C:\Users\A02341813\Documents\micro_final\Final\system_stm32l4xx.h</FilePath>
+              <FilePath>C:\Users\A02341813\Documents\Final\Final\startup_stm32l476xx.s</FilePath>
             </File>
             <File>
               <FileName>stm32l476xx.h</FileName>
               <FileType>5</FileType>
-              <FilePath>C:\Users\A02341813\Documents\micro_final\Final\stm32l476xx.h</FilePath>
+              <FilePath>C:\Users\A02341813\Documents\Final\Final\stm32l476xx.h</FilePath>
             </File>
             <File>
               <FileName>Final.c</FileName>
@@ -414,6 +414,16 @@
               <FilePath>.\set_light.c</FilePath>
             </File>
             <File>
+              <FileName>USSensor.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\USSensor.c</FilePath>
+            </File>
+            <File>
+              <FileName>set_light.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\set_light.h</FilePath>
+            </File>
+            <File>
               <FileName>clock.c</FileName>
               <FileType>1</FileType>
               <FilePath>.\clock.c</FilePath>
@@ -424,14 +434,44 @@
               <FilePath>.\clock.h</FilePath>
             </File>
             <File>
-              <FileName>buzzer.c</FileName>
+              <FileName>LCD.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\buzzer.c</FilePath>
+              <FilePath>.\LCD.c</FilePath>
             </File>
             <File>
-              <FileName>buzzer.h</FileName>
+              <FileName>LCD.h</FileName>
               <FileType>5</FileType>
-              <FilePath>.\buzzer.h</FilePath>
+              <FilePath>.\LCD.h</FilePath>
+            </File>
+            <File>
+              <FileName>core_cm4_constants.s</FileName>
+              <FileType>2</FileType>
+              <FilePath>.\core_cm4_constants.s</FilePath>
+            </File>
+            <File>
+              <FileName>EXTIs.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\EXTIs.h</FilePath>
+            </File>
+            <File>
+              <FileName>EXTIs.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\EXTIs.c</FilePath>
+            </File>
+            <File>
+              <FileName>core_cm4.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\core_cm4.h</FilePath>
+            </File>
+            <File>
+              <FileName>players.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\players.c</FilePath>
+            </File>
+            <File>
+              <FileName>players.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\players.h</FilePath>
             </File>
           </Files>
         </Group>
